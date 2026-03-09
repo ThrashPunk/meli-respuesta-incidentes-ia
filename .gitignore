@@ -1,0 +1,5 @@
+.env
+data/three_months.csv
+data/sospechosos_idor.json
+__pycache__/
+*.pyc
