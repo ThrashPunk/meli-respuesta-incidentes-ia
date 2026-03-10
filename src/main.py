@@ -40,4 +40,4 @@ def run_incident_response():
     print("-" * 50)
 
 if __name__ == "__main__":
-    run_incident_response()
+    run_incident_response(

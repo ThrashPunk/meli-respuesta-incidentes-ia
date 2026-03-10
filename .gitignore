@@ -1,5 +1,5 @@
 .env
-data/three_months.csv
-data/sospechosos_idor.json
+github-recovery-codes.txt
+data/*.csv
 __pycache__/
-*.pyc
+.DS_Store
